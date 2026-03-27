@@ -100,6 +100,6 @@ Digite a cidade (ou pressione Enter para São Paulo):
 
 ---
 
-**Autor:** Seu Nome  
+**Autor:** Arthur Angelo De Jesus  
 **Linguagem:** C#  
 **Nível:** Intermediário ⭐⭐
